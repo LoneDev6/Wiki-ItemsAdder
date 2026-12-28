@@ -1,6 +1,6 @@
 # ExecutableBlocks
 
-More info: [https://docs.ssomar.com/executableblocks/compatible-plugins#itemsadder](https://docs.ssomar.com/executableblocks/compatible-plugins#itemsadder)
+More info: [https://splugins.net/docs/tools-for-all-plugins-score/compatible-plugins#itemsadder](https://splugins.net/docs/tools-for-all-plugins-score/compatible-plugins#itemsadder)
 
 Download: [https://www.spigotmc.org/resources/%E2%AD%90-executable-blocks-%E2%AD%90-custom-traps-generators-builders-triggers-animated-effect-blocks.94696/](https://www.spigotmc.org/resources/%E2%AD%90-executable-blocks-%E2%AD%90-custom-traps-generators-builders-triggers-animated-effect-blocks.94696/)
 

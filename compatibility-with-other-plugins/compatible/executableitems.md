@@ -2,6 +2,10 @@
 
 ## [Download here](https://www.spigotmc.org/resources/custom-items-free-executable-items-1-12-1-17.77578/)
 
+Official page: [https://splugins.net/plugins/executableitems](https://splugins.net/plugins/executableitems)
+
+More info: [https://splugins.net/docs/tools-for-all-plugins-score/compatible-plugins#itemsadder](https://splugins.net/docs/tools-for-all-plugins-score/compatible-plugins#itemsadder)
+
 ## How to connect an ExecutableItem to an ItemsAdder custom item
 
 ## Create the ItemsAdder item
